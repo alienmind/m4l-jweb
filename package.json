@@ -13,7 +13,8 @@
 		"install:device": "m4l-jweb install",
 		"preview": "vite preview --host 127.0.0.1 --port 4175",
 		"test": "vitest run",
-		"format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"packages/*/src/**/*.{ts,mjs}\""
+		"format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"packages/*/src/**/*.{ts,mjs}\"",
+		"release": "pnpm -r --filter=./packages/* publish --access public"
 	},
 	"dependencies": {
 		"@m4l-jweb/bridge": "workspace:*",
